@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>FluffySprink</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loader">
+  <div class="cloud"></div>
+  <p>Chargement... ☁️</p>
+</div>
+  <script>
+window.addEventListener("load", () => {
+  setTimeout(() => {
+    document.getElementById("loader").style.display = "none";
+  }, 2000);
+});
+</script>
+
+
+<div class="stars"></div>
+
+  <!-- HEADER -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Fluffy<span>Sprink</span></h1>
+      <ul class="nav-links">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#produit">Produit</a></li>
+        <li><a href="#avis">Avis</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="accueil" class="hero">
+    <div class="hero-text">
+      <h2>Un nuage de douceur ☁️</h2>
+      <p>Découvrez FluffySprink, la boisson bubble-gum pastel qui fait pétiller vos journées.</p>
+      <a href="#produit" class="btn">Goûter maintenant</a>
+    </div>
+   <div class="canette-slider">
+  <img id="canette" src="https://i.postimg.cc/PrKpHhzZ/canette1.png" alt="Canette FluffySprink">
+</div>
+    
+
+  </section>
+
+  <!-- PRODUIT -->
+  <section id="produit" class="produit">
+    <h2>Pourquoi FluffySprink ?</h2>
+    <div class="cards">
+      <div class="card">🌸 Goût bubble-gum magique</div>
+      <div class="card">☁️ Texture légère & pétillante</div>
+      <div class="card">💖 Design kawaii pastel</div>
+    </div>
+  </section>
+  <section id="saveurs">
+  <h2>Nos saveurs gourmandes 🍹</h2>
+  <div class="flavors">
+    <div class="flavor-card">
+      <img src="https://i.postimg.cc/g0JGpVS1/t-l-charger-2.jpg" alt="Saveur Fraise">
+      <h3>Fraise Magique 🍓</h3>
+      <p>Un goût sucré qui fond comme un nuage.</p>
+    </div>
+    <div class="flavor-card">
+      <img src="https://i.postimg.cc/Z5jJX7cr/t-l-charger-3.jpg" alt="Saveur Myrtille">
+      <h3>Myrtille Mystique 🫐</h3>
+      <p>Une explosion fruitée qui pétille en bouche.</p>
+    </div>
+    <div class="flavor-card">
+      <img src="https://i.postimg.cc/15Gmr5V7/t-l-charger-4.jpg" alt="Saveur Citron">
+      <h3>Citron Enchanté 🍋</h3>
+      <p>De la fraîcheur pétillante avec une touche pastel.</p>
+    </div>
+  </div>
+</section>
+  <section id="avis" class="avis">
+  <h2>Ce qu'ils pensent de FluffySprink ✨</h2>
+  <div class="avis-container">
+    
+    <div class="avis-card">
+      <p class="avis-texte">“Un goût incroyable, j’ai l’impression de boire un nuage sucré !”</p>
+      <div class="avis-user">
+        <img src="https://i.postimg.cc/6q8kFG3R/avatar1.png" alt="Avatar" class="avatar">
+        <span class="username">Léna ★★★★★</span>
+      </div>
+    </div>
+
+    <div class="avis-card">
+      <p class="avis-texte">“Design trop mignon, j’ai envie d’en collectionner toutes les canettes 🥰.”</p>
+      <div class="avis-user">
+        <img src="https://i.postimg.cc/1t4V3Tx0/avatar2.png" alt="Avatar" class="avatar">
+        <span class="username">Tom ★★★★☆</span>
+      </div>
+    </div>
+
+    <div class="avis-card">
+      <p class="avis-texte">“Bulles légères, goût parfait, ça change des sodas classiques ✨.”</p>
+      <div class="avis-user">
+        <img src="https://i.postimg.cc/9Qy5Qh0S/avatar3.png" alt="Avatar" class="avatar">
+        <span class="username">Maya ★★★★★</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+  <section id="ou-trouver">
+  <h2>Où nous trouver ? 📍</h2>
+  <p class="intro">FluffySprink est disponible dans vos boutiques préférées et en ligne !</p>
+  
+  <div class="map-container">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.9999387952386!2d2.292292615674104!3d48.85837307928774!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66fdeb5f9c2f7%3A0x40b82c3688b6d40!2sTour%20Eiffel!5e0!3m2!1sfr!2sfr!4v1671123456789" 
+      width="100%" 
+      height="300" 
+      style="border:0;" 
+      allowfullscreen="" 
+      loading="lazy">
+    </iframe>
+  </div>
+
+  <div class="shops">
+    <div class="shop">
+      <h3>🛍️ Boutique Paris Centre</h3>
+      <p>123 Rue du Bonbon, 75001 Paris</p>
+    </div>
+    <div class="shop">
+      <h3>🏪 Fluffy Market</h3>
+      <p>42 Avenue des Nuages, 69000 Lyon</p>
+    </div>
+    <div class="shop">
+      <h3>🌸 Pop Store</h3>
+      <p>7 Allée des Douceurs, 13000 Marseille</p>
+    </div>
+  </div>
+</section>
+
+<section id="fun-facts">
+  <h2>✨ Fun Facts ✨</h2>
+  <div class="facts">
+    <div class="fact-bubble">💖 0% sucre ajouté !</div>
+    <div class="fact-bubble">☁️ Inspiré des nuages kawaii</div>
+    <div class="fact-bubble">🌸 Boisson 100% pastel vibes</div>
+    <div class="fact-bubble">🫧 Des bulles plus légères que l’air</div>
+  </div>
+</section>
+
+
+  <!-- AVIS -->
+  <section id="avis" class="avis">
+    <h2>Ils adorent !</h2>
+    <blockquote>“On dirait que je bois un nuage sucré 🫧” — Emma</blockquote>
+    <blockquote>“Trop mignon et super frais 💕” — Lucas</blockquote>
+  </section>
+  <div class="bubbles">
+  <span></span><span></span><span></span>
+  <span></span><span></span><span></span>
+  <span></span><span></span><span></span>
+</div>
+<div class="clouds">
+  <div class="cloud"></div>
+  <div class="cloud"></div>
+</div>
+
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Envie de distribuer FluffyDrink ? Parlons-en !</p>
+    <a href="mailto:contact@fluffydrink.com" class="btn">Écrire</a>
+  </section>
+<section id="newsletter">
+  <h2>🌸 Rejoins la FluffyFamily 🌸</h2>
+  <p>Abonne-toi pour recevoir des bulles de bonheur et nos nouvelles saveurs 💖</p>
+  <form class="newsletter-form">
+    <input type="email" placeholder="Ton email mignon ✨" required>
+    <button type="submit">Je m’abonne 💌</button>
+  </form>
+</section>
+<section id="equipe">
+  <h2>Notre Équipe Fluffy 🧸</h2>
+  <div class="team">
+    
+    <div class="member">
+      <img src="https://i.postimg.cc/FHRN0byG/t-l-charger-5.jpg" alt="Membre 1">
+      <p class="role">🌸 Design Master</p>
+      <p class="name">L'artiste</p>
+    </div>
+    
+    <div class="member">
+      <img src="https://i.postimg.cc/02Z96Xwb/t-l-charger-6.jpg" alt="Membre 2">
+      <p class="role">🫧 Artist expert</p>
+      <p class="name">Le chef</p>
+    </div>
+    
+    <div class="member">
+      <img src="https://i.postimg.cc/fTMwRQkG/t-l-charger-7.jpg" alt="Membre 3">
+      <p class="role">☁️ Web Dev</p>
+      <p class="name">le druide</p>
+    </div>
+    
+  </div>
+</section>
+
+
+  <!-- FOOTER -->
+ <footer>
+  <p>🌸 Merci de visiter <strong>FluffySprink</strong> 🌸</p>
+  <p>Suivez-nous : 
+    <a href="#">Instagram</a> | 
+    <a href="#">TikTok</a> | 
+    <a href="#">Twitter</a>
+  </p>
+  <p class="small">© 2025 FluffySprink. Made with 💖 and bubbles.</p>
+</footer>
+  
+<button id="nightMode">🌙 Nuit étoilée</button>
+
+</body>
+</html>
+<button id="rainbow-btn">🌈 Mode Rainbow</button>
